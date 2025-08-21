@@ -1,0 +1,16 @@
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* subtle card hover */
+.hover-card { transition: transform .18s ease, box-shadow .18s ease; }
+.hover-card:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.08); }
+
+/* cards with icons (if you add icons later) */
+.card .small { color: #6c757d; }
+
+/* simple gradient header for the summary */
+.card .card-body h5 { font-weight: 600; }
+
+/* for printing/PDF, ensure fonts are legible */
+@media print {
+  .hover-card { box-shadow: none; transform: none; }
+}
